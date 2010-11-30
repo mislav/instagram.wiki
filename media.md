@@ -53,6 +53,8 @@ GET `http://instagr.am/api/v1/media/<ID>/permalink/`
       "status": "ok"
     }
 
+It might seem that this method is unnecessary, since all it does is returns a URL of predictable format containing the media's "code" value ("R2FE" in last example). However, in my testing I found out that permalinks are *not* active (i.e. will not show the image on the public website) before this resource is hit for the first time. This might be part of their privacy measure to prevent guessing URLs for items which the original author didn't intend to share.
+
 ## Like item
 
 GET `http://instagr.am/api/v1/media/<ID>/like/`

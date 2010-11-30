@@ -1,3 +1,5 @@
+# User resources
+
 Single user (recurring pattern):
 
     {
@@ -7,10 +9,7 @@ Single user (recurring pattern):
       "full_name": "Yumeno Kanbai"
     }
 
-User info
----------
-
-*No authentication*
+## User info (unauthenticated)
 
 GET `http://instagr.am/api/v1/users/<ID>/info/`
 
@@ -27,8 +26,7 @@ GET `http://instagr.am/api/v1/users/<ID>/info/`
       "status": "ok"
     }
 
-User search
------------
+## User search
 
 POST `http://instagr.am/api/v1/users/search/`
 

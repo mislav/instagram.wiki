@@ -1,5 +1,8 @@
-Recent activity
----------------
+# Activity stream
+
+Shown in the "news" tab on the iPhone, activity is information about comments and likes on your items since it was last fetched.
+
+## Recent activity
 
 GET `http://instagr.am/api/v1/activity/recent/`
 

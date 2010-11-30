@@ -1,19 +1,16 @@
-Personal timeline
------------------
+# Timeline resources
+
+All timeline types share the same response format (shown in the end).
+
+## Personal timeline
 
 GET `http://instagr.am/api/v1/feed/timeline/`
 
-Popular timeline
-----------------
-
-*No authentication*
+## Popular timeline (unauthenticated)
 
 GET `http://instagr.am/api/v1/feed/popular/`
 
-User's timeline
----------------
-
-*No authentication*
+## User's timeline  (unauthenticated)
 
 GET `http://instagr.am/api/v1/feed/user/<ID>/`
 
@@ -21,8 +18,7 @@ Params:
 
 * **max_id**: fetch records until ID given
 
-All timelines example response
-------------------------------
+Example response:
 
     {
       "items": [

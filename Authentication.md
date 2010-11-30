@@ -1,7 +1,6 @@
 Authentication is performed with username/password and sessions are kept with expiring cookies.
 
-Login
------
+## Login
 
 POST `https://instagr.am/api/v1/accounts/login/`
 
@@ -24,8 +23,7 @@ Sets cookies:
 * **ds_user**: username
 * **ds_user_id**: user ID
 
-Logout
-------
+## Logout
 
 GET `http://instagr.am/api/v1/accounts/logout/`
 

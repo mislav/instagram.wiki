@@ -1,11 +1,14 @@
-Many friendships
-----------------
+# Friendship resources
+
+"Friendships" are simply follower/following relationships between users.
+
+## Many friendships info
 
 POST `http://instagr.am/api/v1/friendships/show_many/`
 
 Params:
 
-* **user_id**: user's ID; this param can appear multiple times
+* **user_id**: user's ID; this param can be supplied multiple times
 
 Example response:
 
@@ -20,8 +23,7 @@ Example response:
       "status": "ok"
     }
 
-Single friendship
------------------
+## Single friendship info
 
 GET `http://instagr.am/api/v1/friendships/show/<ID>/`
 
@@ -33,8 +35,7 @@ GET `http://instagr.am/api/v1/friendships/show/<ID>/`
       "following": true
     }
 
-My follower stats
------------------
+## My follower stats
 
 GET `http://instagr.am/api/v1/friendships/stats/`
 

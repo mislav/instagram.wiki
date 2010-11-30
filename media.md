@@ -1,3 +1,5 @@
+# Media resources
+
 Single media (recurring pattern):
 
     {
@@ -42,8 +44,7 @@ Single media (recurring pattern):
       ]
     }
 
-Get permalink
--------------
+## Get permalink
 
 GET `http://instagr.am/api/v1/media/<ID>/permalink/`
 
@@ -52,15 +53,13 @@ GET `http://instagr.am/api/v1/media/<ID>/permalink/`
       "status": "ok"
     }
 
-Like item
----------
+## Like item
 
 GET `http://instagr.am/api/v1/media/<ID>/like/`
     
     {"status": "ok"}
 
-Post comment
-------------
+## Post comment
 
 POST `http://instagr.am/api/v1/media/<ID>/comment/`
 
@@ -83,8 +82,7 @@ Example response:
       "status": "ok"
     }
 
-Post new media
---------------
+## Post new media
 
 Posting appears to happen in two phases:
 
@@ -98,6 +96,8 @@ Params (multipart post):
 * **photo**: file
 
 Response is the usual `{"status": "ok"}`.
+
+### New media: second phase
 
 POST `https://instagr.am/api/v1/media/configure/`
 

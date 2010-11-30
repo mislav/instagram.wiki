@@ -51,3 +51,66 @@ GET `http://instagr.am/api/v1/media/<ID>/permalink/`
       "permalink": "http://instagr.am/p/R2FE/",
       "status": "ok"
     }
+
+Like item
+---------
+
+GET `http://instagr.am/api/v1/media/<ID>/like/`
+    
+    {"status": "ok"}
+
+Post comment
+------------
+
+POST `http://instagr.am/api/v1/media/<ID>/comment/`
+
+Params:
+
+* **comment_text**: comment body
+
+Example response:
+
+    {
+      "comment": {
+        "created_at": 1291073754.0,
+        "content_type": "comment",
+        "media_id": 6755764,
+        "text": "...",
+        "type": 0,
+        "user_id": 35241,
+        "user": <user>
+      },
+      "status": "ok"
+    }
+
+Post new media
+--------------
+
+Posting appears to happen in two phases:
+
+POST `http://instagr.am/api/v1/media/upload/`
+
+Params (multipart post):
+
+* **device_timestamp**: timestamp (in seconds)
+* **lat**: latitude
+* **lng**: longitude
+* **photo**: file
+
+Response is the usual `{"status": "ok"}`.
+
+POST `https://instagr.am/api/v1/media/configure/`
+
+(Not sure why the second one is over HTTPS.)
+
+Params:
+
+* **device_timestamp**: timestamp (in seconds)
+* **caption**: will appear as first comment
+* **filter_type**: filter code
+* **source_type**: source code
+
+    {
+      "media": <media>,
+      "status": "ok"
+    }

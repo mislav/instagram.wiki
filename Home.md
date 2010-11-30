@@ -13,15 +13,20 @@ On the other hand, the API seems well-designed (for the most part) and easy to u
 * [[Activity]] — personal updates
 * [[Authentication]]
 
-Not requiring authentication:
+**Note:** recurring representations of users and media items are truncated in sample responses; their format is documented in [[Users]] and [[Media]], respectively.
+
+### Specific resources not requiring authentication:
 
 * User info
 * Popular timeline
 * Single user's items
 
-To be documented:
+### To be documented:
 
 * Friend finder APIs
 * Profile updating
 
-Note: recurring representations of users and media items are truncated in sample responses; their format is documented in [[Users]] and [[Media]], respectively.
+## Client libraries
+
+* [Mislav's "instagram"](https://github.com/mislav/instagram) (Ruby)
+* [rays/python-instagram](https://github.com/rays/python-instagram) (Python) — work in progress

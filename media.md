@@ -41,8 +41,21 @@ Single media (recurring pattern):
           "height": 612,
           "width": 612
         }
-      ]
+      ],
+      "lat": 41.39691,
+      "lng": 2.170623,
+      "location": {
+        "external_source": "foursquare",
+        "pk": 79981,
+        "name": "Teambox HQ",
+        "address": "Carrer de Bonsoms, 21",
+        "external_id": 1558689,
+        "lat": 41.3733147,
+        "lng": 2.1263734
+      }
     }
+
+If the item is not geolocated, location properties ("lat", "lng" and "location") are not present.
 
 ## Get permalink
 

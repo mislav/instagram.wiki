@@ -1,8 +1,8 @@
 # Instagram API
 
-This documents Instagram's unofficial API used by their iPhone app. The API is *not publicized* by Instagram and therefore is to be considered **unstable**.
+This site documents Instagram's unofficial API as used by their iPhone app. The API is *not publicized* by [Instagram][] and therefore is to be considered **unstable**.
 
-On the other hand, the API seems well-designed (for the most part) and easy to use. All responses are in JSON format. Some resources are available without authentication; such are indicated explicitly here in the docs.
+On the other hand, the API seems well-designed (for the most part) and easy to use. All responses are in JSON format. Some resources are available without authentication; such are explicitly marked in the documentation.
 
 ## Resources
 
@@ -28,5 +28,10 @@ On the other hand, the API seems well-designed (for the most part) and easy to u
 
 ## Client libraries
 
-* [Mislav's "instagram"](https://github.com/mislav/instagram) (Ruby)
-* [rays/python-instagram](https://github.com/rays/python-instagram) (Python) — work in progress
+* [Mislav's "instagram"][mislav] (Ruby) — in use at [instagram.heroku.com](http://instagram.heroku.com)
+* [rays/python-instagram][rays] (Python) — work in progress
+
+
+[instagram]: http://instagr.am/
+[mislav]: https://github.com/mislav/instagram
+[rays]: https://github.com/rays/python-instagram

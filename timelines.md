@@ -28,4 +28,19 @@ Example response:
       "num_results": 32,
       "status": "ok"
     }
-    
+
+## User's timeline in JSONP for cross-site requests
+
+If you need to fetch a user's timeline in your client-side JavaScript, your only option is [JSONP][] since Ajax is limited with the same-origin request policy.
+
+Instagram API doesn't support JSONP, but you can use [instagram.heroku.com](http://instagram.heroku.com) which acts as a JSON proxy site:
+
+GET `http://instagram.heroku.com/users/<ID>.json?_callback=<NAME>`
+
+Example response if the callback was named "myInstagram":
+
+    myInstagram({"items":[...]})
+
+This is designed so can use the above resource in combination with the dynamic SCRIPT tag.
+
+[jsonp]: http://en.wikipedia.org/wiki/JSON#JSONP

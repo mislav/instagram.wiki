@@ -8,7 +8,7 @@ Params:
 
 * **username**: username
 * **password**: password
-* **device_id**: without iPhone device ID it will not work
+* **device_id**: required; submit a fake iPhone device ID like "0000"
 
 Example response:
 

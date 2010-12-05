@@ -10,6 +10,8 @@ Params:
 * **password**: password
 * **device_id**: required; submit a fake iPhone device ID like "0000"
 
+The device ID is a 40 char hex string that's unique for every Apple device. If you don't know your device ID, use any non-empty string; it can be shorter than 40 characters. Use a value that's obviously fake so they can filter it out from real devices.
+
 Example response:
 
     {
@@ -22,6 +24,16 @@ Sets cookies:
 * **sessionid**: session ID hash
 * **ds_user**: username
 * **ds_user_id**: user ID
+
+In case of failure, responses are as follows:
+
+    # missing params:
+    {"status": "fail", "message": "invalid parameters"}
+    
+    # authentication failed:
+    {"status": "fail", "message": "Invalid username/password"}
+
+All responses, even the failures, are returned with an HTTP 200 status code.
 
 ## Logout
 

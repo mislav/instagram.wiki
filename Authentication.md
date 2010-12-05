@@ -10,7 +10,7 @@ Params:
 * **password**: password
 * **device_id**: required; submit a fake iPhone device ID like "0000"
 
-The device ID is a 40 char hex string that's unique for every Apple device. If you don't know your device ID, use any non-empty string; it can be shorter than 40 characters. Use a value that's obviously fake so they can filter it out from real devices.
+The device ID is a 40 char hex string that's unique for every Apple device. If you don't know your device ID, use any non-empty string; it can be shorter than 40 characters. Use a value that's obviously fake so Instagram people can filter it out from real values.
 
 Example response:
 

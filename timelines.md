@@ -10,7 +10,7 @@ GET `http://instagr.am/api/v1/feed/timeline/`
 
 GET `http://instagr.am/api/v1/feed/popular/`
 
-## User's timeline  (unauthenticated)
+## User's timeline (unauthenticated)
 
 GET `http://instagr.am/api/v1/feed/user/<ID>/`
 

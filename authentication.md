@@ -1,4 +1,4 @@
-Authentication is performed with username/password and sessions are kept with expiring cookies.
+Authentication is performed with username/password and sessions are kept with HTTP cookies.
 
 ## Login
 
@@ -19,11 +19,13 @@ Example response:
       "logged_in_user": <user>
     }
 
-Sets cookies:
+Cookies that are set in the response:
 
 * **sessionid**: session ID hash
 * **ds_user**: username
 * **ds_user_id**: user ID
+
+You should include these cookies in subsequent requests to API resources, since most of them require authentication. Some of the cookies are set to expire; however the server still accepts them after the expiry date, so it seems they can be used permanently.
 
 In case of failure, responses are as follows:
 

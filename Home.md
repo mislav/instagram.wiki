@@ -6,11 +6,12 @@ On the other hand, the API seems well-designed (for the most part) and easy to u
 
 ## Resources
 
-* [[Users]] — user info, search
+* [[Users]] — user info, search, Addressbook/Twitter friends lookup
 * [[Media]] — permalink, like, post comment, upload media
 * [[Timelines]] — main timeline, popular items, single user's items
-* [[Friendships]] — followers stats
+* [[Friendships]] — followers stats, list of following/followers
 * [[Activity]] — personal updates
+* [[Account]] — update personal info, privacy settings
 * [[Authentication]]
 
 **Note:** recurring representations of users and media items are truncated in sample responses; their format is documented in [[Users]] and [[Media]], respectively.
@@ -20,11 +21,6 @@ On the other hand, the API seems well-designed (for the most part) and easy to u
 * User info
 * Popular timeline
 * Single user's items
-
-### To be documented:
-
-* Friend finder APIs
-* Profile updating
 
 ## Client libraries
 

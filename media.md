@@ -74,6 +74,12 @@ GET `http://instagr.am/api/v1/media/<ID>/like/`
     
     {"status": "ok"}
 
+## Delete item
+
+GET `http://instagr.am/api/v1/media/908966/delete/`
+
+    {"status": "ok"}
+
 ## Post comment
 
 POST `http://instagr.am/api/v1/media/<ID>/comment/`

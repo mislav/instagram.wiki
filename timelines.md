@@ -43,4 +43,19 @@ Example response if the callback was named "myInstagram":
 
 This is designed so can use the above resource in combination with the dynamic SCRIPT tag.
 
+## Location-based timeline (unauthenticated)
+
+GET `http://instagr.am/api/v1/feed/location/<ID>/`
+
+Gets all medias taken at the location specified by ID. The location ID is the value of the "location.pk" key in a [[media]].
+
+Response format:
+
+    {
+      "items": [<medias>],
+      "num_results": 2,
+      "status": "ok"
+    }
+
+
 [jsonp]: http://en.wikipedia.org/wiki/JSON#JSONP

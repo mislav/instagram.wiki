@@ -26,8 +26,10 @@ On the other hand, the API seems well-designed (for the most part) and easy to u
 
 * [Mislav's "instagram"][mislav] (Ruby) — in use at [instagram.heroku.com](http://instagram.heroku.com)
 * [rays/python-instagram][rays] (Python) — work in progress
+* [gruzilla/phpinstagram][gruzilla] (PHP) — work in progress
 
 
 [instagram]: http://instagr.am/
 [mislav]: https://github.com/mislav/instagram
 [rays]: https://github.com/rays/python-instagram
+[gruzilla]: https://github.com/gruzilla/phpinstagram

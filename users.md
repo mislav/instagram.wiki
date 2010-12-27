@@ -76,7 +76,10 @@ POST `http://instagr.am/api/v1/twitter/find/`
 
 Params:
 
-* **screen_name**: a Twitter username
+* **twitter_username**
+* **twitter_access_token_key**
+* **twitter_access_token_secret**
+* **share_to_twitter**: unknown (the iPhone client sends "1")
 
 Response format:
 

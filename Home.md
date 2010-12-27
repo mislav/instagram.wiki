@@ -2,7 +2,11 @@
 
 This site documents Instagram's unofficial API as used by their iPhone app. The API is *not publicized* by [Instagram][] and therefore is to be considered **unstable**.
 
-On the other hand, the API seems well-designed (for the most part) and easy to use. All responses are in JSON format. Some resources are available without authentication; such are explicitly marked in the documentation.
+## What you need to know
+
+* All requests have to contain "Instagram" in the user-agent header
+* Most requests need to contain session cookies after [[authentication]], with the exception of few resources listed below
+* All responses are in JSON format
 
 ## Resources
 

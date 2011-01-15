@@ -10,7 +10,7 @@ Single media (recurring pattern):
       "user": <user>,
       "taken_at": 1291067762.0,
       "code": "aG-H",
-      "likers": [<users>],
+      "liker_ids": [<user IDs>],
       "comments": [
         {
           "created_at": 1291067788.0,

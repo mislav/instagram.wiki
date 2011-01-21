@@ -99,6 +99,12 @@ GET `http://instagr.am/api/v1/media/<ID>/like/`
     
     {"status": "ok"}
 
+## Unlike item
+
+GET `http://instagr.am/api/v1/media/<ID>/unlike/`
+    
+    {"status": "ok"}
+
 ## Delete item
 
 GET `http://instagr.am/api/v1/media/908966/delete/`

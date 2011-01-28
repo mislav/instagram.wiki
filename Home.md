@@ -13,6 +13,7 @@ This site documents Instagram's unofficial API as used by their iPhone app. The 
 * [[Users]] — user info, search, Addressbook/Twitter friends lookup
 * [[Media]] — permalink, like, post comment, upload media
 * [[Timelines]] — main timeline, popular items, single user's items
+* [[Searching|search]] — search tags, tag info, find by tag
 * [[Friendships]] — followers stats, list of following/followers
 * [[Activity]] — personal updates
 * [[Account]] — update personal info, privacy settings

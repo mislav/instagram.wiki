@@ -10,6 +10,7 @@ Single media (recurring pattern):
       "user": <user>,
       "taken_at": 1291067762.0,
       "code": "aG-H",
+      "likers": [<users>],
       "liker_ids": [<user IDs>],
       "comments": [
         {
@@ -56,6 +57,8 @@ Single media (recurring pattern):
     }
 
 If the item is not geolocated, location properties ("lat", "lng" and "location") are not present.
+
+**Note about "likers" and "liker_ids":** sometimes one field is present, sometimes the other. If there aren't many likes, then "likers" field is present and contains [[user info|users]] for each person. Otherwise, "liker_ids" contains only user IDs to save bandwidth for popular items.
 
 ## Get permalink
 

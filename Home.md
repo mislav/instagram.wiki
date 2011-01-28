@@ -26,6 +26,7 @@ This site documents Instagram's unofficial API as used by their iPhone app. The 
 * User info
 * Popular timeline
 * Single user's items
+* Searching tags / search by tag
 
 ## Client libraries
 

@@ -1,6 +1,6 @@
-# Instagram API
+# Unofficial Instagram API
 
-This site documents Instagram's unofficial API as used by their iPhone app. The API is *not publicized* by [Instagram][] and therefore is to be considered **unstable**.
+This site documents Instagram's **unofficial** API used by their iPhone app. This is **not** what you want to use if you're creating Instagram apps. Instead, visit [their official API site][official].
 
 ## What you need to know
 
@@ -39,3 +39,4 @@ This site documents Instagram's unofficial API as used by their iPhone app. The 
 [mislav]: https://github.com/mislav/instagram
 [rays]: https://github.com/rays/python-instagram
 [gruzilla]: https://github.com/gruzilla/phpinstagram
+[official]: http://instagram.com/developer/ "Official Instagram API site and documentation"

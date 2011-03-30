@@ -81,3 +81,23 @@ Response format:
         "outgoing_request": false
       }
     }
+
+
+## Stop following a user
+
+GET `http://instagr.am/api/v1/friendships/destroy/<ID>/`
+
+Response format:
+
+
+    {
+      "status": "ok", 
+      "friendship_status": {
+        "incoming_request": false, 
+        "followed_by": true,
+        "outgoing_request": false, 
+        "following": false,
+        "blocking": false,
+        "is_private": false
+       }
+    }

@@ -2,7 +2,7 @@
 
 ## Basic info for current user
 
-GET `http://instagr.am/api/v1/accounts/current_user/`
+GET `http://instagram.com/api/v1/accounts/current_user/`
 
     {
       "user": <user>,
@@ -11,7 +11,7 @@ GET `http://instagr.am/api/v1/accounts/current_user/`
 
 ## Update account info
 
-POST `http://instagr.am/accounts/edit_inapp/`
+POST `http://instagram.com/accounts/edit_inapp/`
 
 Params:
 
@@ -29,9 +29,9 @@ The response to this resource is an *HTML page*. Safely discard.
 
 ## Account privacy
 
-GET `http://instagr.am/api/v1/accounts/set_private/`
+GET `http://instagram.com/api/v1/accounts/set_private/`
 
-GET `http://instagr.am/api/v1/accounts/set_public/`
+GET `http://instagram.com/api/v1/accounts/set_public/`
 
 Making an account private means new followers will have to wait for authorization from your part. Existing followers are not affected.
 

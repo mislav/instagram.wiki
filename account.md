@@ -24,7 +24,8 @@ Params:
 * **birthday_month**: 1 - 12
 * **birthday_day**
 * **birthday_year**
-
+* **biography**(for bio)
+* **external_url**
 The response to this resource is an *HTML page*. Safely discard.
 
 ## Account privacy
